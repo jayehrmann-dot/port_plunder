@@ -6,9 +6,6 @@ wreckage, and make it through the fort's doorway before the harbor gates swing
 shut. The catch: **every cannon shot kicks your boat backward**, away from the
 fort. Atari 2600 looks, single-screen action, inside your terminal.
 
-For a GitHub README, wrap the image in a `<p align="center">` tag:
-
-```html
 <p align="center">
   <img width="445" height="370" alt="port_plunder" src="https://github.com/user-attachments/assets/2914b6bb-e8fd-41b6-a8f7-336f7feb1f48" />
 </p>
